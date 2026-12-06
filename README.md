@@ -1,7 +1,5 @@
 # Оно тебе надо
 
-[![Tests](https://github.com/shulayonok/ono-tebe-nado-fd/actions/workflows/tests.yml/badge.svg)](https://github.com/shulayonok/ono-tebe-nado-fd/actions/workflows/tests.yml)
-
 Лендинг вымышленного аукциона «Оно тебе надо» — аукциона вещей, в которые никто не верил. Проект свёрстан по макету в рамках обучения в Яндекс Практикуме.
 
 ![Главная страница проекта](./images/cover.jpg)
